@@ -1,4 +1,32 @@
-## Hi there 👋
+# Hi, I'm Jesrel (@jes419) 👋
+### Software & Systems Engineer | TypeScript, Python, Docker & Microservices
+
+- 🔭 **Currently Building:** High-performance microservices, health-monitoring tools, and containerized utilities.
+- 🛠️ **Core Tech Stack:** TypeScript, Node.js, Express, Python, Docker, Linux/Bash.
+- ⚡ **Focus Areas:** Multi-stage container builds, low-latency production systems, and API validation tools.
+
+---
+
+### 🚀 Featured Projects
+
+- ⚙️ **[ts-service-health-checker](https://github.com/jes419/ts-service-health-checker)**
+  *Production-ready Dockerized TypeScript microservice for real-time HTTP service health monitoring.*
+
+- 🐍 **[api-payload-validator](https://github.com/jes419/api-payload-validator)**
+  *Lightweight Python utility for robust API schema and payload verification.*
+
+---
+
+### 🛠️ Tech Stack & Tools
+- **Languages:** TypeScript, Python, JavaScript
+- **Backend & Web:** Node.js, Express, REST APIs
+- **DevOps & Containers:** Docker, Git, Linux
+
+---
+
+### 📫 Connect with Me
+- **GitHub:** [@jes419](https://github.com/jes419)
+- **LinkedIn:** [LinkedIn Profile](https://www.linkedin.com/in/jay-leo-dalimocon-387602428/)
 
 <!--
 **jes419/jes419** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
