@@ -15,6 +15,8 @@
 - 🐍 **[api-payload-validator](https://github.com/jes419/api-payload-validator)**
   *Lightweight Python utility for robust API schema and payload verification.*
 
+- ⚙️ **[async-job-queue-processor](https://github.com/jes419/async-job-queue-processor)**: High-concurrency asynchronous job queue worker with automated retries, Redis backing, and Docker orchestration.
+
 ---
 
 ### 🛠️ Tech Stack & Tools
