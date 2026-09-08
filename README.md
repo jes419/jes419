@@ -1,4 +1,4 @@
-# Hi, I'm Jesrel (@jes419) 👋
+# Hi, I'm Jay (@jes419) 👋
 ### Software & Systems Engineer | TypeScript, Python, Docker & Microservices
 
 - 🔭 **Currently Building:** High-performance microservices, health-monitoring tools, and containerized utilities.
