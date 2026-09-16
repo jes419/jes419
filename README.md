@@ -17,6 +17,9 @@
 
 ### 🚀 Featured Projects
 
+- ⚡ **[fastapi-ai-data-router](https://github.com/jes419/fastapi-ai-data-router)**
+  *Production-ready FastAPI microservice for ingesting, validating (Pydantic), and structuring raw data payloads for AI pipelines.*
+
 - 🧠 **[agentic-study-assistant](https://github.com/jes419/agentic-study-assistant)**
   *Python-based agentic workflows utilizing LLMs (Claude/ChatGPT) for automated data processing, academic synthesis, and structured RAG pipelines.*
 
