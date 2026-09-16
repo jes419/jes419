@@ -7,6 +7,14 @@
 
 ---
 
+### 🎓 AI Agent Workflow: Continuous Learning & Academic Research
+
+- **Accelerated Upskilling:** Directing coding agents (Claude, ChatGPT) to deconstruct complex computer science concepts from advanced certification programs into rapid, deployable prototypes.
+- **Academic Synthesis:** Leveraging AI to evaluate references, refine technical writing, and logically structure complex academic research and technical documentation.
+- **Knowledge Management:** Applying prompt engineering and context management to efficiently process, organize, and query dense educational materials.
+
+---
+
 ### 🚀 Featured Projects
 
 - ⚙️ **[ts-service-health-checker](https://github.com/jes419/ts-service-health-checker)**
