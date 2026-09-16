@@ -17,13 +17,17 @@
 
 ### 🚀 Featured Projects
 
+- 🧠 **[agentic-study-assistant](https://github.com/jes419/agentic-study-assistant)**
+  *Python-based agentic workflows utilizing LLMs (Claude/ChatGPT) for automated data processing, academic synthesis, and structured RAG pipelines.*
+
 - ⚙️ **[ts-service-health-checker](https://github.com/jes419/ts-service-health-checker)**
   *Production-ready Dockerized TypeScript microservice for real-time HTTP service health monitoring.*
 
 - 🐍 **[api-payload-validator](https://github.com/jes419/api-payload-validator)**
   *Lightweight Python utility for robust API schema and payload verification.*
 
-- ⚙️ **[async-job-queue-processor](https://github.com/jes419/async-job-queue-processor)**: High-concurrency asynchronous job queue worker with automated retries, Redis backing, and Docker orchestration.
+- ⚙️ **[async-job-queue-processor](https://github.com/jes419/async-job-queue-processor)**
+  *High-concurrency asynchronous job queue worker with automated retries, Redis backing, and Docker orchestration.*
 
 ---
 
