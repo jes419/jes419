@@ -1,61 +1,96 @@
 # Hi, I'm Jay (@jes419) 👋
-### Software & Systems Engineer | TypeScript, Python, Docker & Microservices
 
-- 🔭 **Currently Building:** High-performance microservices, health-monitoring tools, and containerized utilities.
-- 🛠️ **Core Tech Stack:** TypeScript, Node.js, Express, Python, Docker, Linux/Bash.
-- ⚡ **Focus Areas:** Multi-stage container builds, low-latency production systems, and API validation tools.
+### Software & Systems Engineer | Python, TypeScript, AI Engineering & Backend Systems
 
----
+I build backend services, AI-powered applications, API validation tools, and containerized systems focused on reliability, maintainability, and practical engineering solutions.
 
-### 🎓 AI Agent Workflow: Continuous Learning & Academic Research
-
-- **Accelerated Upskilling:** Directing coding agents (Claude, ChatGPT) to deconstruct complex computer science concepts from advanced certification programs into rapid, deployable prototypes.
-- **Academic Synthesis:** Leveraging AI to evaluate references, refine technical writing, and logically structure complex academic research and technical documentation.
-- **Knowledge Management:** Applying prompt engineering and context management to efficiently process, organize, and query dense educational materials.
+- 🔭 **Currently Building:** AI evaluation systems, high-performance microservices, and backend automation tools.
+- 🧠 **AI & LLM Engineering:** LLM evaluation, local model inference, prompt engineering, and AI workflows.
+- ⚙️ **Backend Engineering:** Python, FastAPI, TypeScript, Node.js, REST APIs, and data validation.
+- 🐳 **Systems & DevOps:** Docker, Git, Linux/Bash, service monitoring, and asynchronous processing.
 
 ---
 
-### 🚀 Featured Projects
+## 🚀 Featured Projects
 
-- ⚡ **[fastapi-ai-data-router](https://github.com/jes419/fastapi-ai-data-router)**
-  *Production-ready FastAPI microservice for ingesting, validating (Pydantic), and structuring raw data payloads for AI pipelines.*
+### 🧠 [AI Evaluation Platform](https://github.com/jes419/ai-evaluation-platform)
 
-- 🧠 **[agentic-study-assistant](https://github.com/jes419/agentic-study-assistant)**
-  *Python-based agentic workflows utilizing LLMs (Claude/ChatGPT) for automated data processing, academic synthesis, and structured RAG pipelines.*
+A full-stack platform for evaluating AI-generated responses using deterministic scoring and an LLM-based judge.
 
-- ⚙️ **[ts-service-health-checker](https://github.com/jes419/ts-service-health-checker)**
-  *Production-ready Dockerized TypeScript microservice for real-time HTTP service health monitoring.*
+- Evaluates accuracy, relevance, and completeness.
+- Compares deterministic scores with LLM judge assessments.
+- Integrates a local Ollama model (`qwen3:8b`).
+- Stores evaluation history using SQLite.
+- Provides analytics, pagination, and a React dashboard.
+- Includes FastAPI endpoints, structured error handling, and automated tests.
 
-- 🐍 **[api-payload-validator](https://github.com/jes419/api-payload-validator)**
-  *Lightweight Python utility for robust API schema and payload verification.*
+**Tech Stack:** Python, FastAPI, React, SQLite, SQLAlchemy, Ollama, Qwen3:8B, Pytest, Vite
 
-- ⚙️ **[async-job-queue-processor](https://github.com/jes419/async-job-queue-processor)**
-  *High-concurrency asynchronous job queue worker with automated retries, Redis backing, and Docker orchestration.*
+### ⚡ [fastapi-ai-data-router](https://github.com/jes419/fastapi-ai-data-router)
+
+A FastAPI microservice for ingesting, validating, and structuring raw data payloads for AI pipelines.
+
+**Tech Stack:** Python, FastAPI, Pydantic, REST APIs
+
+### 🧠 [agentic-study-assistant](https://github.com/jes419/agentic-study-assistant)
+
+An AI-assisted learning and research workflow for processing information, synthesizing references, and organizing structured knowledge.
+
+**Tech Stack:** Python, LLM Workflows, Prompt Engineering, RAG
+
+### ⚙️ [ts-service-health-checker](https://github.com/jes419/ts-service-health-checker)
+
+A Dockerized TypeScript service for monitoring HTTP endpoint availability and service health.
+
+**Tech Stack:** TypeScript, Node.js, Docker, HTTP APIs
+
+### 🐍 [api-payload-validator](https://github.com/jes419/api-payload-validator)
+
+A lightweight Python utility for validating API payloads and checking data against expected schemas.
+
+**Tech Stack:** Python, Data Validation, API Testing
+
+### ⚙️ [async-job-queue-processor](https://github.com/jes419/async-job-queue-processor)
+
+An asynchronous job-processing system designed around concurrent task execution, automated retries, and queue-backed workloads.
+
+**Tech Stack:** Python, Async Processing, Redis, Docker
 
 ---
 
-### 🛠️ Tech Stack & Tools
-- **Languages:** TypeScript, Python, JavaScript
-- **Backend & Web:** Node.js, Express, REST APIs
-- **DevOps & Containers:** Docker, Git, Linux
+## 🛠️ Technical Skills
+
+| Category | Technologies |
+|---|---|
+| Languages | Python, TypeScript, JavaScript |
+| Backend Development | FastAPI, Node.js, Express, REST APIs |
+| AI & LLM Engineering | Ollama, LLM Evaluation, Prompt Engineering, RAG Workflows |
+| Data & Validation | Pydantic, SQLAlchemy, SQLite, API Schema Validation |
+| Frontend Development | React, Vite, HTML, CSS |
+| Testing & Quality | Pytest, API Testing, Structured Error Handling |
+| DevOps & Systems | Docker, Git, Linux, Bash |
 
 ---
 
-### 📫 Connect with Me
+## 🎓 AI-Assisted Learning & Research
+
+- **Technical Learning:** Using AI coding assistants to explore computer science concepts and develop practical prototypes.
+- **Research & Documentation:** Organizing technical information, evaluating references, and improving structured documentation.
+- **Workflow Design:** Applying prompt engineering and context management to build repeatable AI-assisted workflows.
+
+---
+
+## 📌 Engineering Focus
+
+- Building maintainable and testable backend services.
+- Evaluating the quality and consistency of LLM-generated responses.
+- Designing reliable APIs with structured validation and error handling.
+- Integrating databases and local AI inference into full-stack applications.
+- Improving software quality through automated testing and analytics.
+
+---
+
+## 🔗 📫 Connect with Me
+
 - **GitHub:** [@jes419](https://github.com/jes419)
 - **LinkedIn:** [LinkedIn Profile](https://www.linkedin.com/in/jay-leo-dalimocon-387602428/)
-
-<!--
-**jes419/jes419** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
