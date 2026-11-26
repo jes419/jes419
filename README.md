@@ -1,13 +1,30 @@
-# Hi, I'm Jay (@jes419) 👋
+ <div align="center">
 
-### Software & Systems Engineer | Python, TypeScript, AI Engineering & Backend Systems
+# Hi, I'm Jay Leo 👋
 
-I build backend services, AI-powered applications, API validation tools, and containerized systems focused on reliability, maintainability, and practical engineering solutions.
+### Software Engineer | Backend Systems | AI Engineering
 
-- 🔭 **Currently Building:** AI evaluation systems, high-performance microservices, and backend automation tools.
-- 🧠 **AI & LLM Engineering:** LLM evaluation, local model inference, prompt engineering, and AI workflows.
-- ⚙️ **Backend Engineering:** Python, FastAPI, TypeScript, Node.js, REST APIs, and data validation.
-- 🐳 **Systems & DevOps:** Docker, Git, Linux/Bash, service monitoring, and asynchronous processing.
+**Building reliable software, intelligent applications, and scalable backend systems.**
+
+[![GitHub](https://img.shields.io/badge/GitHub-jes419-181717?style=for-the-badge&logo=github)](https://github.com/jes419)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/jay-leo-dalimocon-387602428/)
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+I'm a Software Engineer focused on backend development, full-stack applications, AI engineering, and systems automation.
+
+I build practical software solutions involving REST APIs, data validation, AI-powered workflows, asynchronous processing, and containerized applications. My engineering approach emphasizes clean architecture, maintainability, reliability, and testable code.
+
+- 🔭 **Currently Building:** AI evaluation systems, backend services, and automation tools.
+- 🧠 **AI Engineering:** LLM evaluation, local model inference, prompt engineering, and AI workflows.
+- ⚙️ **Backend Development:** Python, FastAPI, TypeScript, Node.js, and REST APIs.
+- 🖥️ **Full-Stack Development:** React, TypeScript, frontend integration, and backend systems.
+- 🐳 **Systems & DevOps:** Docker, Git, Linux, Bash, and asynchronous processing.
+- 🎯 **Engineering Focus:** Building reliable, maintainable, and production-oriented software.
 
 ---
 
@@ -15,46 +32,47 @@ I build backend services, AI-powered applications, API validation tools, and con
 
 ### 🧠 [AI Evaluation Platform](https://github.com/jes419/ai-evaluation-platform)
 
-A full-stack platform for evaluating AI-generated responses using deterministic scoring and an LLM-based judge.
+A full-stack platform for evaluating AI-generated responses through deterministic scoring and an LLM-based judge.
 
-- Evaluates accuracy, relevance, and completeness.
+**Key Features**
+- Evaluates response accuracy, relevance, and completeness.
 - Compares deterministic scores with LLM judge assessments.
-- Integrates a local Ollama model (`qwen3:8b`).
+- Integrates local Ollama inference using `qwen3:8b`.
 - Stores evaluation history using SQLite.
-- Provides analytics, pagination, and a React dashboard.
-- Includes FastAPI endpoints, structured error handling, and automated tests.
+- Includes analytics, pagination, and a React dashboard.
+- Provides FastAPI endpoints, structured error handling, and automated tests.
 
-**Tech Stack:** Python, FastAPI, React, SQLite, SQLAlchemy, Ollama, Qwen3:8B, Pytest, Vite
+**Tech Stack:** Python · FastAPI · React · SQLite · SQLAlchemy · Ollama · Qwen3:8B · Pytest · Vite
 
-### ⚡ [fastapi-ai-data-router](https://github.com/jes419/fastapi-ai-data-router)
+### ⚡ [FastAPI AI Data Router](https://github.com/jes419/fastapi-ai-data-router)
 
-A FastAPI microservice for ingesting, validating, and structuring raw data payloads for AI pipelines.
+A FastAPI microservice designed to ingest, validate, and structure raw data payloads for AI pipelines.
 
-**Tech Stack:** Python, FastAPI, Pydantic, REST APIs
+**Tech Stack:** Python · FastAPI · Pydantic · REST APIs
 
-### 🧠 [agentic-study-assistant](https://github.com/jes419/agentic-study-assistant)
+### 🤖 [Agentic Study Assistant](https://github.com/jes419/agentic-study-assistant)
 
 An AI-assisted learning and research workflow for processing information, synthesizing references, and organizing structured knowledge.
 
-**Tech Stack:** Python, LLM Workflows, Prompt Engineering, RAG
+**Tech Stack:** Python · LLM Workflows · Prompt Engineering · RAG
 
-### ⚙️ [ts-service-health-checker](https://github.com/jes419/ts-service-health-checker)
+### ⚙️ [TypeScript Service Health Checker](https://github.com/jes419/ts-service-health-checker)
 
 A Dockerized TypeScript service for monitoring HTTP endpoint availability and service health.
 
-**Tech Stack:** TypeScript, Node.js, Docker, HTTP APIs
+**Tech Stack:** TypeScript · Node.js · Docker · HTTP APIs
 
-### 🐍 [api-payload-validator](https://github.com/jes419/api-payload-validator)
+### 🐍 [API Payload Validator](https://github.com/jes419/api-payload-validator)
 
 A lightweight Python utility for validating API payloads and checking data against expected schemas.
 
-**Tech Stack:** Python, Data Validation, API Testing
+**Tech Stack:** Python · Data Validation · API Testing
 
-### ⚙️ [async-job-queue-processor](https://github.com/jes419/async-job-queue-processor)
+### 🔄 [Async Job Queue Processor](https://github.com/jes419/async-job-queue-processor)
 
 An asynchronous job-processing system designed around concurrent task execution, automated retries, and queue-backed workloads.
 
-**Tech Stack:** Python, Async Processing, Redis, Docker
+**Tech Stack:** Python · Async Processing · Redis · Docker
 
 ---
 
@@ -62,35 +80,60 @@ An asynchronous job-processing system designed around concurrent task execution,
 
 | Category | Technologies |
 |---|---|
-| Languages | Python, TypeScript, JavaScript |
-| Backend Development | FastAPI, Node.js, Express, REST APIs |
-| AI & LLM Engineering | Ollama, LLM Evaluation, Prompt Engineering, RAG Workflows |
-| Data & Validation | Pydantic, SQLAlchemy, SQLite, API Schema Validation |
-| Frontend Development | React, Vite, HTML, CSS |
-| Testing & Quality | Pytest, API Testing, Structured Error Handling |
-| DevOps & Systems | Docker, Git, Linux, Bash |
+| **Programming Languages** | Python, TypeScript, JavaScript |
+| **Backend Development** | FastAPI, Node.js, Express, REST APIs |
+| **Frontend Development** | React, Vite, HTML, CSS |
+| **AI & LLM Engineering** | Ollama, LLM Evaluation, Prompt Engineering, RAG |
+| **Data & Validation** | Pydantic, SQLAlchemy, SQLite, API Schema Validation |
+| **Testing & Quality** | Pytest, API Testing, Structured Error Handling |
+| **Databases** | SQLite, PostgreSQL, Firebase, Supabase |
+| **DevOps & Infrastructure** | Docker, Git, Linux, Bash |
 
 ---
 
-## 🎓 AI-Assisted Learning & Research
+## 🧠 AI-Assisted Engineering
 
-- **Technical Learning:** Using AI coding assistants to explore computer science concepts and develop practical prototypes.
-- **Research & Documentation:** Organizing technical information, evaluating references, and improving structured documentation.
-- **Workflow Design:** Applying prompt engineering and context management to build repeatable AI-assisted workflows.
+I explore and apply AI-assisted development practices to improve software engineering workflows.
+
+- **AI Integration:** Working with LLM APIs, local inference, and AI-powered applications.
+- **Workflow Automation:** Building repeatable workflows using APIs, webhooks, and automation tools.
+- **Technical Research:** Using AI-assisted research to explore engineering concepts and develop practical prototypes.
+- **Development Productivity:** Applying AI coding assistants for debugging, prototyping, testing, and documentation.
 
 ---
 
-## 📌 Engineering Focus
+## 🎯 Engineering Focus
 
-- Building maintainable and testable backend services.
-- Evaluating the quality and consistency of LLM-generated responses.
-- Designing reliable APIs with structured validation and error handling.
+My current technical interests include:
+
+- Designing maintainable backend architectures and REST APIs.
+- Building reliable services with structured validation and error handling.
+- Evaluating the quality, accuracy, and consistency of LLM-generated responses.
 - Integrating databases and local AI inference into full-stack applications.
-- Improving software quality through automated testing and analytics.
+- Developing asynchronous systems and queue-based processing.
+- Improving software quality through automated testing and engineering practices.
 
 ---
 
-## 🔗 📫 Connect with Me
+## 📊 GitHub Activity
 
-- **GitHub:** [@jes419](https://github.com/jes419)
-- **LinkedIn:** [LinkedIn Profile](https://www.linkedin.com/in/jay-leo-dalimocon-387602428/)
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=jes419&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=jes419&layout=compact&theme=github_dark&hide_border=true)
+
+</div>
+
+---
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-jes419-181717?style=for-the-badge&logo=github)](https://github.com/jes419)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Jay%20Leo-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/jay-leo-dalimocon-387602428/)
+
+**Thanks for visiting my GitHub profile!**
+
+</div>
