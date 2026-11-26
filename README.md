@@ -1,6 +1,6 @@
  <div align="center">
 
-# Hi, I'm Jay Leo 👋
+# Hi, I'm Jay 👋
 
 ### Software Engineer | Backend Systems | AI Engineering
 
