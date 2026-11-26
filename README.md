@@ -1,13 +1,19 @@
  <div align="center">
 
-# Hi, I'm Jay 👋
+  <img src="jay-software-engineering.gif" alt="Jay - Software Engineering Animated Banner" width="100%">
 
-### Software Engineer | Backend Systems | AI Engineering
+  <br>
 
-**Building reliable software, intelligent applications, and scalable backend systems.**
+  # Hi, I'm Jay 👋
 
-[![GitHub](https://img.shields.io/badge/GitHub-jes419-181717?style=for-the-badge&logo=github)](https://github.com/jes419)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/jay-leo-dalimocon-387602428/)
+  ### Software Engineer | Backend Systems | AI Engineering
+
+  **Building reliable software, intelligent applications, and scalable backend systems.**
+
+  <br>
+
+  [![GitHub](https://img.shields.io/badge/GitHub-jes419-181717?style=for-the-badge&logo=github)](https://github.com/jes419)
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/jay-leo-dalimocon-387602428/)
 
 </div>
 
@@ -119,9 +125,11 @@ My current technical interests include:
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=jes419&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github)
+  <img src="https://github-readme-stats.vercel.app/api?username=jes419&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="Jay's GitHub Statistics">
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=jes419&layout=compact&theme=github_dark&hide_border=true)
+  <br>
+
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jes419&layout=compact&theme=github_dark&hide_border=true" alt="Most Used Programming Languages">
 
 </div>
 
@@ -131,9 +139,14 @@ My current technical interests include:
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-jes419-181717?style=for-the-badge&logo=github)](https://github.com/jes419)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Jay%20Leo-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/jay-leo-dalimocon-387602428/)
+  [![GitHub](https://img.shields.io/badge/GitHub-jes419-181717?style=for-the-badge&logo=github)](https://github.com/jes419)
 
-**Thanks for visiting my GitHub profile!**
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-Jay%20Leo-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/jay-leo-dalimocon-387602428/)
+
+  <br>
+
+  **Thanks for visiting my GitHub profile!**
+
+  *Building. Automating. Engineering.*
 
 </div>
